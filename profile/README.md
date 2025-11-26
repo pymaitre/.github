@@ -11,7 +11,7 @@ A. Private libraries implemented for images (e.g., CT):
   Python library for DICOM folder organization.
   2) **[dcm_anonymize](https://pymaitre.github.io/dcm_anonymize)**:
   Code to anonimize dicom files in parallel.
-  3) **[srmip](https://pymaitre.github.io/srmip)**:
+  3) **[resmip](https://pymaitre.github.io/resmip)**:
   Python library for Medical Image Processing (MIP).
   4) **[libsrdl](https://pymaitre.github.io/libsrdl)**:
   Package for DL librabry applied to medical physics, applications for segmentation.
