@@ -7,15 +7,17 @@ Link to repositories are public documentation of them, the code is instead priva
 ![pymaitre_qr_code](https://github.com/pymaitre/.github/blob/main/profile/pymaitre_qrcode.png)
 
 A. Private libraries implemented for images (e.g., CT):
-  1) **[dcm_folder](https://pymaitre.github.io/dcm_folder)**:
-  Python library for DICOM folder organization.
-  2) **[dcm_anonymize](https://pymaitre.github.io/dcm_anonymize)**:
-  Code to anonimize dicom files in parallel.
-  3) **[resmip](https://pymaitre.github.io/resmip)**:
+  1) **[pydicomlink](https://github.com/pymaitre/pydicomlink)**:
+  Python library for DICOM query/retrieve.
+  2) **[Pydicom-Toolkit](https://github.com/pymaitre/pydicom-toolkit)**:
+  Python toolkit for organising, anonymising, and exporting DICOM medical imaging datasets.
+  3) **[resmip](https://github.com/pymaitre/resmip)**:
   Python library for Medical Image Processing (MIP).
-  4) **[libsrdl](https://pymaitre.github.io/libsrdl)**:
+  4) **[Densitometry](https://github.com/pymaitre/Densitometry)**:
+  Python library for DICOM analysis, extraction of ROI's densitometry histograms and the associated features.
+  5) **[libsrdl](https://github.com/pymaitre/libsrdl)**:
   Package for DL librabry applied to medical physics, applications for segmentation.
-  5) **[vetr-ai](https://github.com/pymaitre/vetr-ai)**:
+  6) **[vetr-ai](https://github.com/pymaitre/vetr-ai)**:
   Python library for processing, analyzing, and preparing Whole Slide Images (WSIs) in digital pathology.
   It offers fast I/O, reliable preprocessing utilities, and YOLO-ready tissue segmentation, making it a solid foundation for AI workflows on histology slides.
 
