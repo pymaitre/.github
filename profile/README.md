@@ -15,7 +15,7 @@ A. Private libraries implemented for images (e.g., CT):
   Python library for Medical Image Processing (MIP).
   4) **[libsrdl](https://pymaitre.github.io/libsrdl)**:
   Package for DL librabry applied to medical physics, applications for segmentation.
-  5) **[vetr-ai](https://pymaitre.github.io/vetr-ai)**:
+  5) **[vetr-ai](https://github.com/pymaitre/vetr-ai)**:
   Python library for processing, analyzing, and preparing Whole Slide Images (WSIs) in digital pathology.
   It offers fast I/O, reliable preprocessing utilities, and YOLO-ready tissue segmentation, making it a solid foundation for AI workflows on histology slides.
 
