@@ -6,7 +6,7 @@ Link to repositories are public documentation of them, the code is instead priva
 
 ![pymaitre_qr_code](https://github.com/pymaitre/.github/blob/main/profile/pymaitre_qrcode.png)
 
-A. Private libraries implemented for images (e.g., CT):
+A. Libraries implemented for images (e.g., CT):
   1) **[pydicomlink](https://github.com/pymaitre/pydicomlink)**:
   Python library for DICOM query/retrieve.
   2) **[Pydicom-Toolkit](https://github.com/pymaitre/pydicom-toolkit)**:
